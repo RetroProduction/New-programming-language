@@ -1,0 +1,1 @@
+Triontia is a programming language built for game engines and is in full beta. We do not condom any actions of copying, this is only a engine, and a scripting language to use and is advanced enough to have its own ai rebooting system and processes of use. 
